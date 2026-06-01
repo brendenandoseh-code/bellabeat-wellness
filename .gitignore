@@ -1,0 +1,7 @@
+# Jupyter autosave / cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Raw data is not distributed with this repo — download from the sources in README.md
+*.csv
