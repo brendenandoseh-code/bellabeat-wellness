@@ -40,6 +40,12 @@ Standard clean → validate → analyze workflow on each dataset, then a cross-d
 - **Compositional bound:** within a day, minutes sum to ~1440, so sleep and sedentary time are *partly* negative by construction — the per-user, between-person analysis sidesteps this, and the association still holds.
 - Raw data files are **not committed** here; download from the source links above to reproduce.
 
+## How I used AI
+
+I used an AI assistant for three things here: drafting and debugging the Python, learning methods I hadn't used before, and editing the prose in this README.
+
+I did not use it to decide what to analyze or to interpret the results. The questions, the analytic choices, and every finding and recommendation above are mine. I can walk through any number on this page and explain why it's there.
+
 ## Reproduce it
 ```powershell
 # Place the Fitbit (Fitabase CSVs) and LifeSnaps data alongside the notebook, then:
